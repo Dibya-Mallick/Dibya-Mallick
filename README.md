@@ -6,10 +6,10 @@
 
 Turning raw data into decisions from **SQL pipelines and data marts** to **dashboards, predictive models and NLP systems**.
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dibya-ayishwarja-mallick)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-00072D?style=for-the-badge&logo=vercel&logoColor=white)](https://dibya-mallick-portfolio.vercel.app/)
 [![LeetCode](https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/dibya_mallick/)
 [![StrataScratch](https://img.shields.io/badge/STRATASCRATCH-1F2937?style=for-the-badge&logo=databricks&logoColor=white)](https://platform.stratascratch.com/user/dibya19erik)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dibya.erik20@gmail.com)
+[![Kaggle](https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/work)
 
 </div>
 
