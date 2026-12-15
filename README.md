@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Dibya
 
-### Data Analytics • Data Science • Data Engineering
+### Data Analytics • Data Engineering • Data Science
 
 Turning raw data into decisions from **SQL pipelines and data marts** to **dashboards, predictive models and NLP systems**.
 
